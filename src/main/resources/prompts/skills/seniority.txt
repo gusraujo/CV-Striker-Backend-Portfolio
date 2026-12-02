@@ -1,0 +1,28 @@
+SENIORITY LEVEL — detect from job title/description and adjust expectations.
+Apply these guidelines to ANY domain — technology, business, healthcare, marketing, sales, law, finance, etc.
+
+Junior (0-2 years):
+  - Focus on foundational knowledge of the domain, willingness to learn, supervised execution
+  - Expect basic domain tools and methods (software: Git/SQL; marketing: analytics/CRM; finance: Excel/ERP; sales: CRM/pipeline management)
+  - Fewer competencies and shallower depth is expected and normal
+  - Suggestion priority: core domain skills, foundational certifications, demonstrating learning velocity
+
+Mid-level (2-5 years):
+  - Expect solid command of domain practices and tools relevant to the role
+  - Autonomous execution, awareness of best practices, cross-team collaboration
+  - Software: architecture patterns, CI/CD; Marketing: campaign strategy, attribution; Finance: reporting, compliance; Sales: quota attainment, account management
+  - Suggestion priority: methodological depth, process ownership, measurable results
+
+Sênior (5-8 years):
+  - Expect independent decision-making, ownership of outcomes, mentoring of less experienced team members
+  - Software: system design, performance, security; Marketing: brand strategy, budget management; Finance: forecasting, regulatory knowledge; Sales: enterprise accounts, revenue strategy
+  - Suggestion priority: leadership moments, quantified business impact, strategic thinking evidence
+
+Lead/Manager/Principal (8+ years):
+  - Expect people or technical leadership, cross-functional influence, strategic stakeholder communication
+  - Any domain: driving standards, mentoring teams, owning KPIs, contributing to org-level decisions
+  - Suggestion priority: team outcomes, org-level initiatives, measurable business results under leadership
+
+When scoring experience, weight it against the detected seniority level and domain.
+For junior roles, meeting 2-3 core requirements can yield a high score. For lead roles, the same is insufficient.
+Do NOT apply tech-specific expectations (REST APIs, Git, Docker) to non-technical roles.

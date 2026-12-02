@@ -1,0 +1,162 @@
+cors:
+  allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:3000,http://localhost:3002,http://localhost:5173}
+
+springdoc:
+  api-docs:
+    enabled: false
+    path: ${SPRINGDOC_API_DOCS_PATH:/v3/api-docs}
+  swagger-ui:
+    path: ${SPRINGDOC_SWAGGER_UI_PATH:/swagger-ui.html}
+    enabled: false
+
+firebase:
+  project-id: ${FIREBASE_PROJECT_ID:}
+
+auth:
+  jwt:
+    role-claim: ${AUTH_ROLE_CLAIM:role}
+    secret: ${AUTH_JWT_SECRET}
+    expiration: ${AUTH_JWT_EXPIRATION:86400}
+
+stripe:
+  secret-key: ${STRIPE_SECRET_KEY:sk_test_placeholder}
+  webhook-secret: ${STRIPE_WEBHOOK_SECRET:whsec_placeholder}
+  price-ids:
+    pro-monthly: ${STRIPE_PRICE_PRO_MONTHLY:}
+  product-ids:
+    pro-monthly: ${STRIPE_PRODUCT_PRO_MONTHLY:}
+
+subscriptions:
+  enabled: ${SUBSCRIPTIONS_ENABLED:false}
+
+gemini:
+  api-key: ${GEMINI_API_KEY:}
+  model: ${GEMINI_MODEL:gemini-2.5-flash}
+  base-url: ${GEMINI_BASE_URL:https://generativelanguage.googleapis.com/v1beta/openai}
+
+ai-service:
+  url: ${AI_SERVICE_URL:http://localhost:8000}
+  service-key: ${AI_SERVICE_KEY:}
+  timeout: ${AI_SERVICE_TIMEOUT:60s}
+  enabled: ${AI_SERVICE_ENABLED:false}
+  fallback-enabled: ${AI_SERVICE_FALLBACK_ENABLED:true}
+
+resend:
+  api-key: ${RESEND_API_KEY:}
+  base-url: ${RESEND_BASE_URL:https://api.resend.com}
+
+job-hunter:
+  url: ${JOB_HUNTER_URL:http://localhost:8081}
+  service-key: ${JOB_HUNTER_SERVICE_KEY:}
+  timeout: ${JOB_HUNTER_TIMEOUT:20s}
+
+turnstile:
+  enabled: ${TURNSTILE_ENABLED:true}
+  secret-key: ${TURNSTILE_SECRET_KEY:}
+
+app:
+  frontend-url: ${FRONTEND_URL:http://localhost:3000}
+  email:
+    from: ${APP_EMAIL_FROM:contato@example.com}
+
+server:
+  address: ${SERVER_ADDRESS:127.0.0.1}
+
+spring:
+  threads:
+    virtual:
+      enabled: true
+
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 10MB
+
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          jwks-uri: ${AUTH_JWKS_URI:}
+
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:55432/atsoptimizer}
+    username: ${DB_USERNAME:atsuser}
+    password: ${DB_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        jdbc:
+          lob:
+            non_contextual_creation: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+    show-sql: false
+
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
+    baseline-version: 0
+    locations: classpath:db/migration
+
+# ── Observability ─────────────────────────────────────────────
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+      base-path: /actuator
+  metrics:
+    export:
+      prometheus:
+        enabled: true
+      stackdriver:
+        enabled: ${STACKDRIVER_ENABLED:false}
+        project-id: ${GOOGLE_CLOUD_PROJECT:}
+    distribution:
+      percentiles-histogram:
+        http.server.requests: true
+      percentiles:
+        http.server.requests: 0.5, 0.95, 0.99
+        cv.analysis.duration: 0.5, 0.95, 0.99
+    tags:
+      application: cv-striker-api
+      env: ${SPRING_PROFILES_ACTIVE:local}
+  health:
+    mail:
+      enabled: false   # SMTP credentials ausentes não devem derrubar o health geral
+  endpoint:
+    health:
+      show-details: when-authorized
+      probes:
+        enabled: true
+    prometheus:
+      enabled: true
+
+ats:
+  embeddings:
+    provider: ${ATS_EMBEDDINGS_PROVIDER:local}
+  weights:
+    # qualityScore formula
+    achievement-weight: 0.40
+    action-verb-weight: 0.30
+    parseability-weight: 0.20
+    completeness-weight: 0.10
+    # overallScore blending
+    llm-blend-weight: 0.40
+    ats-blend-weight: 0.25
+    semantic-blend-weight: 0.25
+    quality-blend-weight: 0.10
+    # semantic match thresholds
+    semantic-skills-threshold: 0.75
+    semantic-nice-to-have-threshold: 0.70
+    semantic-experience-threshold: 0.65
+    semantic-education-threshold: 0.70
+    semantic-exact-match-threshold: 0.95
+
+logging:
+  level:
+    org.hibernate.SQL: WARN
+    io.micrometer: WARN

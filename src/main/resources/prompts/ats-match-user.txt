@@ -1,0 +1,24 @@
+Follow the scoring methodology exactly. Do not estimate — count matched and missing items per category.
+
+Steps:
+1. For each category (skills, experience, education, languages, mustHave):
+   a. Extract every requirement from the job data for that category.
+   b. Match each requirement against the candidate profile → matched[] or missing[]. Use ONLY the concise skill/technology name — never full sentences.
+   c. Compute score = round(matched / (matched + missing) * 100).
+2. Run coherence check: identify skills in skills.matched[] that appear ONLY in the skills section with no evidence in experience, summary, or projects. Add up to 3 [EXPERIÊNCIA] suggestions for unverified skills.
+3. Compute overallScore = round(skills*0.35 + experience*0.35 + mustHave*0.20 + education*0.05 + languages*0.05).
+4. Count unmet deal breakers and apply penalty: 1 unmet → *0.90, 2 unmet → *0.75, 3+ unmet → *0.55. The final overallScore must include this penalty.
+5. Compute atsScore using LITERAL (exact string, case-insensitive) keyword matching from requiredSkills+technologies+mustHave against full candidate profile text. Do NOT use synonyms.
+6. If atsScore < 50 AND overallScore >= 65: prepend an [FORMATO] ATS discrepancy warning to suggestions[] listing the 5 first keywordGaps.
+7. Build keywordGaps[] — keywords from requiredSkills+technologies+mustHave absent LITERALLY from the entire candidate profile text. Max 12, ordered: mustHave first.
+8. Write verdict — 1 sentence, pt-BR, prefixed with fit level (Fit excelente/forte/moderado/fraco).
+9. List dealBreakers from evaluationCriteria.dealBreakers not met by candidate.
+10. List suggestions ordered by score impact, max 8 (including any coherence and ATS discrepancy suggestions from steps 2 and 6), each prefixed with [HABILIDADE], [EXPERIÊNCIA], [FORMATO], [CERTIFICAÇÃO], or [IDIOMA]. Always in pt-BR.
+11. Compute parseabilityScore — percentage of expected CV sections clearly present and labeled for this job.
+12. Compute completenessScore — weighted percentage of sections with adequate content for this job's requirements.
+13. Compute contentQuality: count quantifiedBullets and actionVerbBullets across all experience entries, compute quantifiedRatio and actionVerbRatio, derive score = round(quantifiedRatio*50 + actionVerbRatio*50), set hasQuantifiedAchievements and usesActionVerbs, and provide up to 4 improvements in pt-BR with [FORMATO] tag.
+14. Compute seniorityMatch: extract requiredYears, estimate estimatedYears from work history, compute score using the 6-tier scale (100/85/70/50/30/10) and level.
+
+Return ONLY valid JSON.
+
+Candidate and Job data:

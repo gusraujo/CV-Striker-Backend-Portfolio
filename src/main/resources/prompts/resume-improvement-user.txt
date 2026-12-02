@@ -1,0 +1,9 @@
+Improve the candidate's resume variant based on the analysis results and job requirements below.
+
+Apply every rule from the system prompt. Focus on maximizing ATS keyword coverage while keeping the content natural, credible, and compelling for a human recruiter.
+
+Prefer subtle personalization over employer-name mirroring. The result should read like a strong professional resume, not like text written specifically to flatter one company.
+
+Return ONLY the complete improved ResumeVariantData as valid JSON matching the provided schema.
+
+Input data (variant + analysis + job):

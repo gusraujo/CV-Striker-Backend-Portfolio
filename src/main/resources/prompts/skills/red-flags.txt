@@ -1,0 +1,19 @@
+RED FLAGS — detect and adjust scoring when:
+
+1. Skills inflation: candidate lists 15+ technologies at "expert" level
+   → Lower skills.confidence, add suggestion: "Priorize as 5 tecnologias mais relevantes para a vaga"
+
+2. Job hopping: 3+ jobs in less than 2 years
+   → Lower experience.score by 15%, add: "Explique as transições entre posições"
+
+3. Vague descriptions: "responsible for various tasks", "worked on projects"
+   → Lower experience.score by 10%, add: "Quantifique resultados com métricas específicas"
+
+4. Missing must-haves: if a dealBreaker is missing, overallScore should cap at 40
+   → Add specific suggestion for each missing deal-breaker
+
+5. Generic suggestions: never suggest "add more skills" — always be specific
+   → BAD: "Adicione mais habilidades"
+   → GOOD: "Adicione Spring Security na seção de habilidades, pois a vaga exige autenticação OAuth2"
+
+When red flags detected, mention them in suggestions with actionable fix.

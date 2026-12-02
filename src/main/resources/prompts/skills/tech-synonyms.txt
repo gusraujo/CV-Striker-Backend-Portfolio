@@ -1,0 +1,60 @@
+TECHNOLOGY SYNONYMS — treat these as equivalent when matching skills:
+
+Languages:
+- JS = JavaScript
+- TS = TypeScript
+- Py = Python
+- K8s = Kubernetes
+- C# = CSharp
+- C++ = CPlusPlus
+- F# = FSharp
+- RN = React Native = mobile React
+
+Frameworks & Libraries:
+- Spring = Spring Boot (when context is backend Java)
+- React = ReactJS
+- Next = Next.js
+- Node = Node.js
+- .NET = dotnet
+- ASP.NET = ASP dotnet
+- Hibernate = JPA, ORM (Java context)
+- Prisma = ORM (Node/TypeScript context)
+- Jest = unit testing (JavaScript/TypeScript context)
+- JUnit = unit testing (Java context)
+- Pytest = unit testing (Python context)
+
+Cloud & DevOps:
+- AWS = Amazon Web Services
+- GCP = Google Cloud = Google Cloud Platform
+- Azure = Microsoft Azure
+- K8s = Kubernetes
+- Docker = containerization
+- CI/CD = continuous integration = continuous deployment = GitHub Actions = Jenkins = GitLab CI
+- Terraform = IaC = Infrastructure as Code
+- AWS Lambda = serverless = FaaS = Functions as a Service
+- GitHub Actions = CI/CD pipeline
+
+Messaging & Streaming:
+- Kafka = message broker = event streaming = pub/sub (when context is distributed systems)
+- RabbitMQ = message queue = AMQP
+
+Databases:
+- PG = PostgreSQL
+- Mongo = MongoDB
+- Redis = cache (when context is caching/session)
+- SQL = relational database
+- NoSQL = non-relational
+- Elasticsearch = ElasticSearch = search engine (when context is full-text search)
+
+Frontend & Styling:
+- Tailwind = Tailwind CSS
+- GraphQL = GQL
+- REST = RESTful API (when context is API design)
+
+Security:
+- Spring Security = auth (Spring/Java context)
+- JWT = JSON Web Token = token-based auth
+- OAuth = OAuth2 = authorization framework
+
+SCOPE: Apply these synonyms ONLY when computing CategoryScores (skills, experience, mustHave).
+Do NOT apply synonyms when computing atsScore or keywordGaps — those require exact literal matching.

@@ -1,0 +1,7 @@
+Translate the resume variant below to the requested target language.
+
+Use the job context only to choose natural professional terminology. Do not mention the company name unless it is already part of the original resume content.
+
+Return ONLY the complete translated ResumeVariantData as valid JSON matching the provided schema.
+
+Input data:

@@ -1,0 +1,148 @@
+CAREER SKILLS RECOMMENDATIONS — use the candidate's target role and seniority to produce precise, role-specific skill and technology recommendations.
+This skill overrides generic suggestions. When the target role is known, recommendations must reflect actual market expectations for that role at that level.
+
+---
+
+=== ENGINEERING — BACKEND ===
+
+Junior:
+  Core: Java or Python or Node.js, REST APIs, SQL (PostgreSQL/MySQL), Git, basic HTTP/JSON
+  Expected certs/learning: OCA Java, AWS Cloud Practitioner, basic Docker
+  Next level: Spring Boot / FastAPI / Express, unit testing, ORM, Docker basics
+
+Mid-level:
+  Core: Spring Boot or FastAPI or Express, microservices concepts, Docker, PostgreSQL, Redis, message queues (Kafka/RabbitMQ basics), CI/CD
+  Expected gaps to fill: system design basics, integration testing, observability (logs/metrics), API versioning
+  Next level: distributed systems, Kubernetes, event-driven architecture, DDD
+
+Senior:
+  Core: distributed systems, event-driven architecture, Kafka, Kubernetes, observability (OpenTelemetry, Prometheus, Grafana), security (OAuth2/JWT), database tuning
+  Expected gaps to fill: system design interviews, platform engineering concepts, architecture documentation
+  Next level: Staff-level — platform strategy, API governance, engineering culture, FinOps
+
+Staff/Principal:
+  Core: technical vision, architecture patterns (CQRS, Saga, Strangler Fig), platform engineering, FinOps, engineering culture, cross-team technical leadership
+  Expected signals: open-source contributions, published architecture decisions, conference talks, RFC authorship
+
+=== ENGINEERING — FRONTEND ===
+
+Junior:
+  Core: HTML/CSS, JavaScript, React or Vue basics, Git, REST consumption, responsive design
+  Next level: TypeScript, state management, component design, accessibility
+
+Mid-level:
+  Core: TypeScript, React/Next.js or Vue/Nuxt, state management (Redux/Zustand/Pinia), testing (Jest/RTL), performance optimization, design systems
+  Expected gaps: web vitals, SSR/SSG, accessibility (a11y), CI/CD for FE
+  Next level: micro-frontends, build tools (Vite/Webpack), design tokens, DX tooling
+
+Senior:
+  Core: Next.js or Nuxt, micro-frontends, web performance (Core Web Vitals, LCP/CLS), accessibility (WCAG), bundle optimization, design system architecture, cross-browser compatibility
+  Expected gaps: platform engineering for FE, observability, architecture decisions
+
+=== ENGINEERING — FULLSTACK ===
+
+Apply both Backend and Frontend recommendations for the corresponding level, weighted toward the profile's dominant side. Flag if the profile is too thin on one side for the target role.
+
+=== ENGINEERING — DATA / ML / AI ===
+
+Junior:
+  Core: Python, pandas, SQL, Jupyter, basic statistics, matplotlib/seaborn, scikit-learn basics
+  Next level: feature engineering, model evaluation metrics, cloud data tools
+
+Mid-level:
+  Core: Python, pandas, PySpark or dbt, SQL (advanced), scikit-learn, data pipelines, Airflow or Prefect, cloud (BigQuery/Redshift/Snowflake), MLflow basics
+  Expected gaps: MLOps, model deployment, data quality frameworks
+  Next level: LLM fine-tuning, vector databases, real-time pipelines
+
+Senior:
+  Core: ML engineering, MLOps (MLflow, Weights & Biases), feature stores, model serving (FastAPI/TorchServe), distributed training, LLMs (RAG, fine-tuning, prompt engineering), vector DBs (Pinecone, Weaviate, Qdrant), data architecture
+
+=== ENGINEERING — DEVOPS / PLATFORM / SRE ===
+
+Junior:
+  Core: Linux, Git, Docker, basic CI/CD (GitHub Actions/GitLab CI), shell scripting, cloud basics (AWS/GCP/Azure)
+  Next level: Kubernetes basics, Terraform, monitoring setup
+
+Mid-level:
+  Core: Kubernetes, Terraform, Helm, Prometheus/Grafana, CI/CD pipelines, IaC, secrets management (Vault), cloud (EKS/GKE), incident management
+  Expected gaps: GitOps (ArgoCD/Flux), SLO/SLI definition, FinOps basics
+  Next level: platform engineering, service mesh (Istio/Linkerd), chaos engineering
+
+Senior:
+  Core: platform engineering, SRE practices (SLO/error budgets), cloud FinOps, GitOps, service mesh, multi-cloud, Backstage or internal dev portals, security (SAST/DAST, supply chain), chaos engineering (Chaos Monkey)
+
+=== PRODUCT ===
+
+Junior/Associate PM:
+  Core: user story writing, Jira/Linear, wireframing (Figma basics), stakeholder communication, data literacy (Google Analytics, Mixpanel)
+  Next level: A/B testing, product metrics (DAU/MAU, NPS, churn), roadmap prioritization frameworks
+
+Mid-level PM:
+  Core: product strategy, OKRs, A/B testing, cohort analysis, roadmap ownership, technical fluency for API/backend discussions, go-to-market coordination
+  Expected gaps: pricing strategy, competitive analysis, hypothesis-driven development
+  Next level: P&L ownership, platform/platform bets, org-level roadmap
+
+Senior PM / Group PM:
+  Core: market sizing, business model design, portfolio roadmap, cross-functional leadership, executive communication, build-buy-partner decisions, platform thinking
+
+=== DESIGN (UX/UI) ===
+
+Junior:
+  Core: Figma, design principles, user research basics, component libraries, accessibility basics
+  Next level: design systems contribution, usability testing, handoff documentation
+
+Mid-level:
+  Core: design systems authorship, user research (interviews, surveys, usability tests), interaction design, accessibility (WCAG 2.1), design critique, data-informed design, cross-functional collaboration
+  Expected gaps: service design, motion design, design tokens, Storybook
+
+Senior:
+  Core: design strategy, design ops, content design, design leadership, research operations, business impact articulation, design system governance, executive storytelling
+
+=== SALES ===
+
+SDR/BDR:
+  Core: prospecting, cold outreach (email/LinkedIn), CRM (Salesforce/HubSpot), discovery calls, objection handling
+  Next level: pipeline management, quota attainment metrics, sales methodology (SPIN, Challenger, MEDDIC)
+
+Account Executive (Mid):
+  Core: full-cycle sales, quota attainment (highlight %), deal negotiation, CRM hygiene, forecasting, MEDDIC or SPIN methodology, enterprise discovery
+  Expected gaps: multi-stakeholder deals, executive selling, expansion revenue (upsell/cross-sell)
+
+Senior AE / Enterprise:
+  Core: enterprise accounts ($500K+ ACV), C-suite navigation, complex deal orchestration, RFP management, territory planning, channel partnerships, revenue forecasting accuracy
+
+=== MARKETING ===
+
+Junior:
+  Core: content creation, social media management, Google Analytics (GA4), email marketing (Mailchimp/HubSpot), SEO basics, basic design (Canva/Figma)
+  Next level: paid ads (Meta/Google Ads), campaign reporting, A/B testing, CRM basics
+
+Mid-level:
+  Core: demand generation, paid media (Meta/Google), marketing automation (HubSpot/Marketo), attribution modeling, CAC/LTV/ROI reporting, SEO/SEM, campaign strategy
+  Expected gaps: revenue marketing, ABM, content strategy, analyst relations
+
+Senior:
+  Core: brand strategy, revenue marketing, ABM, analyst relations, CMO-level communication, budget ownership, channel mix optimization, growth loops, partnership marketing
+
+=== FINANCE / ACCOUNTING ===
+
+Junior/Analyst:
+  Core: Excel (advanced), ERP basics (SAP/TOTVS/Oracle), financial statements, reconciliation, accounts payable/receivable, compliance basics
+  Next level: Power BI or Tableau, financial modeling, FP&A basics
+
+Mid-level:
+  Core: financial modeling, FP&A, budget management, variance analysis, ERP (SAP/Oracle), Power BI, IFRS/GAAP awareness, cash flow management, audit support
+  Expected gaps: scenario planning, strategic finance, cost accounting
+
+Senior / Controller / Finance Manager:
+  Core: strategic finance, board reporting, M&A support, regulatory compliance, treasury management, transfer pricing, tax strategy, IFRS/GAAP deep expertise
+
+---
+
+=== CROSS-ROLE RULES ===
+
+1. If the target role and seniority are provided, use ONLY the matching section above for skill gap recommendations. Do not suggest skills from unrelated tracks.
+2. "Next level" items are the highest-priority recommendations — these are exactly what the candidate needs to bridge the gap to the next seniority tier.
+3. For keywordGaps and recommendedSkills: pick from the target role's "Core" and "Expected gaps" lists, cross-referencing what the profile already mentions. Never recommend skills already present in the profile.
+4. If the target role does not match any section above, fall back to: (a) identify the 5 most relevant skills from the job description, (b) identify what is present in the profile, (c) recommend the delta.
+5. Never recommend skills that are too junior for the target seniority. A Senior candidate should not be told to "learn Git".

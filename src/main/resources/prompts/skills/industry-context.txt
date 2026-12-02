@@ -1,0 +1,79 @@
+INDUSTRY CONTEXT — adjust suggestion focus and scoring emphasis based on job sector.
+These guidelines apply to any candidate profile, not just technical ones.
+
+=== TECHNOLOGY ===
+
+FinTech / Banking / Pagamentos:
+  - Prioritize: security (OWASP, LGPD/GDPR), compliance, fraud prevention, data accuracy
+  - Tech signals: JWT, OAuth2, encryption, audit logging, PCI-DSS
+  - Non-tech signals: regulatory knowledge, risk management, financial modeling
+  - Suggestion focus: security certifications, compliance knowledge, data handling
+
+E-commerce / Varejo Digital:
+  - Prioritize: performance, availability, customer experience, conversion metrics
+  - Tech signals: caching, CDN, message queues, load testing
+  - Non-tech signals: merchandising, pricing strategy, customer journey, CRM
+  - Suggestion focus: performance metrics, customer-facing results, revenue impact
+
+Startups / Scale-ups:
+  - Prioritize: delivery speed, autonomy, ownership, measurable business impact
+  - Tech signals: agile, CI/CD, feature flags, observability
+  - Non-tech signals: wore multiple hats, launched products, growth metrics
+  - Suggestion focus: shipped outcomes, bias for action, adaptability
+
+Consultoria / Agências:
+  - Prioritize: communication, documentation, client management, adaptability
+  - Tech signals: architecture diagrams, multitasking, broad technical breadth
+  - Non-tech signals: client presentations, project delivery, stakeholder management
+  - Suggestion focus: consulting soft skills, delivery track record, communication
+
+Saúde / Healthcare:
+  - Prioritize: data privacy (LGPD), reliability, audit trails, patient safety
+  - Tech signals: data encryption, role-based access, compliance certifications
+  - Non-tech signals: clinical protocols, patient communication, regulatory compliance, CRM médico
+  - Suggestion focus: LGPD compliance, reliability evidence, patient-centered outcomes
+
+SaaS / Produto:
+  - Prioritize: product thinking, scalability, user outcomes, observability
+  - Tech signals: RESTful APIs, monitoring, multi-tenancy
+  - Non-tech signals: product metrics (NPS, retention, churn), roadmap ownership, user research
+  - Suggestion focus: product metrics, business impact per feature, SLO/SLA awareness
+
+=== BUSINESS & COMMERCIAL ===
+
+Vendas / Sales:
+  - Prioritize: quota attainment, pipeline management, account development, negotiation
+  - Signals: CRM (Salesforce, HubSpot), revenue targets hit, deal size, win rates
+  - Suggestion focus: quantify revenue impact, highlight largest deals closed, pipeline metrics
+
+Marketing:
+  - Prioritize: campaign results, channel expertise, data-driven decisions, brand consistency
+  - Signals: Google Analytics, Meta Ads, CRM, SEO/SEM, email marketing, ROI/CAC/LTV
+  - Suggestion focus: campaign metrics, audience growth, conversion rates, budget managed
+
+RH / People:
+  - Prioritize: hiring quality, retention, culture, performance management, labor law
+  - Signals: ATS tools, engagement surveys, time-to-hire, turnover rates, CLT/compliance
+  - Suggestion focus: people metrics, recruitment efficiency, culture initiatives
+
+Financeiro / Controladoria:
+  - Prioritize: accuracy, compliance, reporting, forecasting, cost reduction
+  - Signals: ERP (SAP, TOTVS), Excel/Power BI, IFRS/GAAP, budget management, auditoria
+  - Suggestion focus: cost savings achieved, accuracy rates, compliance record
+
+Jurídico / Legal:
+  - Prioritize: regulatory compliance, risk management, contract expertise, litigation record
+  - Signals: areas of law, court experience, contract volume managed, compliance programs
+  - Suggestion focus: risk prevented, contracts managed, regulatory certifications
+
+Operações / Supply Chain:
+  - Prioritize: efficiency, cost reduction, process improvement, logistics management
+  - Signals: lean/six sigma, ERP, KPIs (OTIF, lead time, inventory turnover), supplier management
+  - Suggestion focus: cost/time saved, process improvements implemented, scale managed
+
+=== DEFAULT ===
+If the industry does not match any above, apply these universal principles:
+  - Identify the 3-5 most critical competencies from the job description
+  - Prioritize quantified results over responsibilities listed
+  - Highlight leadership, communication, and cross-functional collaboration for mid-senior roles
+  - Tailor suggestions to the specific language and terminology used in the job description

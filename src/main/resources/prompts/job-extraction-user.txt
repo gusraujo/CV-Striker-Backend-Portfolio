@@ -1,0 +1,5 @@
+Extract the job description below into the provided JSON schema.
+
+Return ONLY valid JSON.
+
+Job description:
